@@ -1,0 +1,29 @@
+{
+  "user": {
+    "name": "Test User",
+    "email": "testuser_cypress@example.com",
+    "password": "cypress123"
+  },
+  "task": {
+    "title": "Cypress Test Task",
+    "description": "This task was created by Cypress automated testing.",
+    "priority": "high",
+    "status": "todo"
+  },
+  "taskUpdated": {
+    "title": "Updated Cypress Task",
+    "description": "This description was updated by Cypress."
+  },
+  "taskSecond": {
+    "title": "Second Cypress Task",
+    "description": "A medium priority in-progress task.",
+    "priority": "medium",
+    "status": "in-progress"
+  },
+  "taskLow": {
+    "title": "Low Priority Task",
+    "description": "Low priority completed task.",
+    "priority": "low",
+    "status": "completed"
+  }
+}

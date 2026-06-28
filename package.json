@@ -1,0 +1,18 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "Web-Based Task Management System - Cypress Test Suite",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:auth": "cypress run --spec cypress/e2e/01_auth.cy.js",
+    "cy:run:tasks": "cypress run --spec cypress/e2e/02_tasks.cy.js",
+    "cy:run:filters": "cypress run --spec cypress/e2e/03_filters.cy.js",
+    "cy:run:dashboard": "cypress run --spec cypress/e2e/04_dashboard.cy.js",
+    "cy:run:validation": "cypress run --spec cypress/e2e/05_form_validation.cy.js",
+    "cy:run:navigation": "cypress run --spec cypress/e2e/06_navigation.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
